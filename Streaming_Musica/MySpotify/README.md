@@ -1,0 +1,31 @@
+# MySpotify 🎵
+
+Projeto acadêmico desenvolvido durante a disciplina de Programação Orientada a Objetos utilizando Java.
+
+## 📚 Sobre o projeto
+
+Este projeto simula um pequeno sistema de streaming de música em modo console, permitindo cadastrar, listar e buscar músicas.
+
+Foi meu primeiro contato com a linguagem Java e com conceitos básicos de programação orientada a objetos.
+
+## ⚙️ Funcionalidades
+
+- Cadastrar músicas
+- Listar todas as músicas cadastradas
+- Buscar músicas por título
+- Buscar músicas por artista
+- Buscar músicas por gênero
+- Exibir estatísticas do sistema
+
+## 🛠 Tecnologias utilizadas
+
+- Java
+- IntelliJ IDEA
+
+## 🎯 Objetivo
+
+Praticar lógica de programação, manipulação de listas e estrutura de menus em aplicações Java.
+
+---
+
+Projeto desenvolvido para fins educacionais.
